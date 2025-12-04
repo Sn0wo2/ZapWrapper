@@ -1,4 +1,4 @@
-package log
+package zaplog
 
 const (
 	Reset       = "\033[0m"

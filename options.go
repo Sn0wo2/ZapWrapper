@@ -1,4 +1,4 @@
-package log
+package zaplog
 
 type Options struct {
 	Dir        string
